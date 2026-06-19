@@ -1,0 +1,22 @@
+faq_list = [
+    ("refund", "Our refund policy allows returns within 30 days of purchase with a valid receipt. Refunds are processed within 5-7 business days."),
+    ("delivery", "Standard delivery takes 3–5 business days. Express delivery (1-2 days) is available for an additional $15."),
+    ("shipping", "We offer free shipping on orders over $50. Standard shipping takes 3–5 business days."),
+    ("warranty", "All products come with a 1-year manufacturer warranty covering defects. Extended warranties available at checkout."),
+    ("cancel order", "Orders can be cancelled within 2 hours of placement. After processing, you'll need to return the item."),
+    ("payment methods", "We accept all major credit cards (Visa, Mastercard, Amex), PayPal, Apple Pay, and Google Pay."),
+    ("track my order", "Track your order using the link in your confirmation email or enter your order number on our tracking page."),
+    ("support timing", "Customer support: Monday-Friday 9 AM-8 PM, Saturday 10 AM-6 PM EST. Live chat available 24/7."),
+    ("working hours", "Business hours: Monday-Friday 9 AM-8 PM, Saturday 10 AM-6 PM EST."),
+    ("exchange policy", "Exchanges within 30 days for unused items in original packaging. Size exchanges are free."),
+    ("return process", "Request a return label through your account, pack the item securely, and drop off at any UPS location."),
+    ("login issue", "Try clearing browser cache/cookies or reset your password. Still having trouble? Contact support."),
+    ("create account", "Click 'Sign Up' in the top-right corner. You'll need a valid email and phone number."),
+    ("forgot password", "Click 'Forgot Password' on the login page and follow the email instructions to reset."),
+    ("app download", "Download our app: iOS App Store or Google Play Store. Search for 'TechCorp Mobile'."),
+    ("update profile", "Log in and go to Account Settings > Profile to update your information."),
+    ("change email", "In Account Settings > Profile, you can update your email. Verification required."),
+    ("change password", "Go to Account Settings > Security to change your password."),
+    ("contact support", "Email: support@techcorp.com, Phone: 1-800-TECH-CORP, or use our live chat feature."),
+    ("newsletter", "Subscribe in your Account Settings > Preferences to receive exclusive offers and updates.")
+]
